@@ -1,0 +1,4 @@
+// Minimal room identity relay via storage; expand with socket connection as needed.
+chrome.runtime.onInstalled.addListener(() => {
+  console.log('Watch Party Sync installed');
+});

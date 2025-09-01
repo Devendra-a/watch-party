@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Watch Party Sync",
+  "version": "0.1.0",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": [
+    "https://www.hotstar.com/*",
+    "https://www.jiocinema.com/*"
+  ],
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.hotstar.com/*",
+        "https://www.jiocinema.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": { "default_title": "Watch Party Sync" }
+}

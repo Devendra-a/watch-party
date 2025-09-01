@@ -1,0 +1,16 @@
+// WARNING: This is a stub. Real integration must hook into the site player API safely.
+(function () {
+  console.log('Watch Party content script loaded');
+  // Example: watch keyboard events as a placeholder for play/pause
+  document.addEventListener('keydown', (e) => {
+    if (e.code === 'Space') {
+      // send a message to your backend socket to broadcast a PLAY/PAUSE
+      console.log('[stub] space pressed -> would emit sync');
+    }
+  });
+
+  // TODO:
+  // - detect player
+  // - observe play/pause/seek
+  // - apply incoming sync events
+})();
